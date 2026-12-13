@@ -104,3 +104,14 @@ except ValueError:
 # age = 2
 # print("il gatto si chiama " + cat + " e ha " + age + " anni") 
 # perchè da errore, perchè non si possono unire stringhe e numeri usando il +, ma si possono unire usando la virgola
+
+
+# Bisogna fare la formattazione:
+
+cat = "Elon"
+age = 2
+weight = 5.678
+
+print("Il mio gatto di chiama %s e ha %d anni e pesa %f.2f kg" % (cat, age, weight)) # %s per stringhe, %d per interi, %f per float
+
+# si vuole stampare un float con due cifre decimali, si può fare così: %.2f
