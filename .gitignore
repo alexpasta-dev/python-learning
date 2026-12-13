@@ -1,0 +1,14 @@
+# File temporanei di Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambienti virtuali (venv)
+.venv/
+venv/
+env/
+
+# File di sistema e dell'editor
+.DS_Store
+Thumbs.db
+.vscode/
