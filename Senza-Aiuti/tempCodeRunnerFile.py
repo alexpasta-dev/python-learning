@@ -1,6 +1,6 @@
 print("La cassaforte del caveau")
 
-Print("Sei un ladro, hai 3 tentativi per indovinare una combinazione di 3 numeri")
+print("Sei un ladro, hai 3 tentativi per indovinare una combinazione di 3 numeri")
 
 print("Buona fortuna")
 
